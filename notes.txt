@@ -1,0 +1,9 @@
+class is a named group of properties and fns
+
+class(engine price,seats) is a template of an object 
+and object(car) is the instance of that class
+
+class is just a logical construct  while objects are physical reality
+objects occupy spaces
+
+new dynamically aloots memory in the run tme
